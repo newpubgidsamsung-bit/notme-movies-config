@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1796630936778,
+  "updatedAt": 1796631479355,
   "sites": [
     {
       "id": "cinehd",
@@ -1017,6 +1017,24 @@
         "http:\/\/145.220.227.91:3128"
       ],
       "featureOverrides": {}
+    },
+    {
+      "installationId": "NM-0317E3337136",
+      "label": "",
+      "enabled": true,
+      "allSites": false,
+      "siteIds": [
+        "einthusan",
+        "fmovies"
+      ],
+      "proxyServers": [
+        "http:\/\/20.98.234.24:8080",
+        "socks:\/\/69.87.200.101:20183",
+        "socks:\/\/5.255.117.250:1080",
+        "socks:\/\/5.255.113.177:1080",
+        "socks:\/\/104.222.245.104:20119"
+      ],
+      "featureOverrides": {}
     }
   ],
   "stremioAddons": [
@@ -1104,7 +1122,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1796630936782,
-    "signature": "MEUCIGh\/MsnDwkeaTqmjTH7RHhnf501We4svM4yueM9uqLI0AiEAreuZW268luFbfIaqMfr4qAYYg+h50uXDRTjRUTnxUog="
+    "signedAt": 1796631479368,
+    "signature": "MEQCIHE3lY0e7iSs6\/PZz04m5z6PqKLnkMWrLfQvQ1raX0nOAiB+Z0RANnD5+9ratdh9JJuZAFozuyapSA5jl+NryKP+eA=="
   }
 }
