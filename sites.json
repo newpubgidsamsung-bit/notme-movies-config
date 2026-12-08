@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1796631479355,
+  "updatedAt": 1796695520955,
   "sites": [
     {
       "id": "cinehd",
@@ -307,8 +307,8 @@
     },
     {
       "id": "aniwaves",
-      "name": "AniWaves",
-      "url": "https:\/\/aniwaves.ru\/home\/",
+      "name": "Kuro Anime",
+      "url": "https:\/\/kurono.nl\/",
       "iconUrl": "https:\/\/raw.githubusercontent.com\/newpubgidsamsung-bit\/notme-movies-config\/main\/site-icons\/aniwaves-1790276420490.png",
       "description": "",
       "category": "anime",
@@ -1122,7 +1122,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1796631479368,
-    "signature": "MEQCIHE3lY0e7iSs6\/PZz04m5z6PqKLnkMWrLfQvQ1raX0nOAiB+Z0RANnD5+9ratdh9JJuZAFozuyapSA5jl+NryKP+eA=="
+    "signedAt": 1796695520958,
+    "signature": "MEYCIQDa+UXNPAb4PDGz9slJpugka0BiNL1Q0MaYQv4ktqtlEgIhAMqxn24eA1QlC2ATciTYdClYx9RBKkzygpiBFEIc0OBO"
   }
 }
