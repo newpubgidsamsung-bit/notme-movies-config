@@ -1,11 +1,11 @@
 {
   "schema": 18,
-  "updatedAt": 1796695520955,
+  "updatedAt": 1796874949680,
   "sites": [
     {
       "id": "cinehd",
-      "name": "CineMovie",
-      "url": "https:\/\/cinejoy.pk\/",
+      "name": "Cinehd",
+      "url": "https:\/\/cinehd.ac",
       "iconUrl": "https:\/\/raw.githubusercontent.com\/newpubgidsamsung-bit\/notme-movies-config\/main\/site-icons\/cinehd-1789793145853.png",
       "description": "",
       "category": "movies",
@@ -1122,7 +1122,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1796695520958,
-    "signature": "MEYCIQDa+UXNPAb4PDGz9slJpugka0BiNL1Q0MaYQv4ktqtlEgIhAMqxn24eA1QlC2ATciTYdClYx9RBKkzygpiBFEIc0OBO"
+    "signedAt": 1796874949682,
+    "signature": "MEUCIQCbvnTxfdVEG1PK8UMxoTIOLOfFlGFbhhaUycXgEbpcWgIgd2PS280i+lBbJDBxWstG\/EzND6OpOBMXRL9wQ3qwOMk="
   }
 }
