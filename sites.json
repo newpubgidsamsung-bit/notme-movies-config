@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1796980967338,
+  "updatedAt": 1796981374352,
   "sites": [
     {
       "id": "cinehd",
@@ -1120,19 +1120,19 @@
   },
   "animeSources": {},
   "windowsUpdate": {
-    "latestVersionCode": 0,
-    "latestVersionName": "",
-    "minimumVersionCode": 0,
-    "updateUrl": "",
+    "latestVersionCode": 2,
+    "latestVersionName": "2",
+    "minimumVersionCode": 2,
+    "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies-for-windows\/releases\/download\/v2\/NotmeMoviesV2-x64.exe",
     "alternateUpdateUrl": "",
-    "sha256": "",
-    "changelog": ""
+    "sha256": "27c8f84531311341cedbce9f419d24893778e10afc74da1245c14a1682ed08ef",
+    "changelog": "Major update\n\n● Added Crunchy roll for Anime Fans\n● Improved Player ui \n● Added new sources for playback\n● Added option remove single tiltes from history and continue watching\n● For windows users V2 is now out with all features\n● Minor fixes on bugs"
   },
   "configSecurity": {
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1796980967341,
-    "signature": "MEUCIQD6reQN2zOACZOUIie18p0q8dXX5Hx2L9P4J55d+sD+zAIgesA2fj8N7LC+l\/tyvZATPn66dhGHRBbXGbwy4v8TEZA="
+    "signedAt": 1796981374357,
+    "signature": "MEYCIQCmefBc4PzcL2xI+W4XU2BueU6AfreEkmZClovx505aywIhAKQNNCXZPFb+VXWoXz04aH4\/EnGMLS4KgK5v3sR+DFnv"
   }
 }
