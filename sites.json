@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1796874949680,
+  "updatedAt": 1796980967338,
   "sites": [
     {
       "id": "cinehd",
@@ -1110,19 +1110,29 @@
     "openSubtitlesApiKey": "Uwf4RI3joZjfqPmK4JhV88XVIjBQ3xrr"
   },
   "appUpdate": {
-    "latestVersionCode": 57,
-    "latestVersionName": "1.5.4",
-    "minimumVersionCode": 57,
+    "latestVersionCode": 58,
+    "latestVersionName": "1.5.5",
+    "minimumVersionCode": 58,
     "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies\/releases\/download\/1.5\/NotmeMovies.apk",
     "alternateUpdateUrl": "",
     "minimumInAppUpdaterVersionCode": 0,
-    "changelog": "Major update\n\n● Added Netflix And Prime And Ipv!!!\n● Improved Ui for better navigation\n● Improved security"
+    "changelog": "Major update\n\n● Added Crunchy roll for Anime Fans\n● Improved Player ui \n● Added new sources for playback\n● Added option remove single tiltes from history and continue watching\n● For windows users V2 is now out with all features\n● Minor fixes on bugs"
+  },
+  "animeSources": {},
+  "windowsUpdate": {
+    "latestVersionCode": 0,
+    "latestVersionName": "",
+    "minimumVersionCode": 0,
+    "updateUrl": "",
+    "alternateUpdateUrl": "",
+    "sha256": "",
+    "changelog": ""
   },
   "configSecurity": {
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1796874949682,
-    "signature": "MEUCIQCbvnTxfdVEG1PK8UMxoTIOLOfFlGFbhhaUycXgEbpcWgIgd2PS280i+lBbJDBxWstG\/EzND6OpOBMXRL9wQ3qwOMk="
+    "signedAt": 1796980967341,
+    "signature": "MEUCIQD6reQN2zOACZOUIie18p0q8dXX5Hx2L9P4J55d+sD+zAIgesA2fj8N7LC+l\/tyvZATPn66dhGHRBbXGbwy4v8TEZA="
   }
 }
