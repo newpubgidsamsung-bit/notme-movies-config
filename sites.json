@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1796982053104,
+  "updatedAt": 1797175042279,
   "sites": [
     {
       "id": "cinehd",
@@ -895,6 +895,49 @@
       "fallbackUrl": "",
       "forceFallback": false,
       "timeoutSeconds": 15
+    },
+    {
+      "id": "notme-anime-hosted",
+      "name": "Crunchyroll",
+      "url": "https:\/\/notme-anime-hosted.valorantstreamnotme.workers.dev\/",
+      "iconUrl": "",
+      "description": "Subbed and dubbed anime",
+      "category": "movies",
+      "dnsMode": "inherit",
+      "adBlockMode": "inherit",
+      "popupBlockMode": "inherit",
+      "redirectProtectionMode": "inherit",
+      "enabled": true,
+      "experience": "web-catalogue",
+      "catalogueManifestUrl": "https:\/\/notme-anime-hosted.valorantstreamnotme.workers.dev\/notme-catalogue.json",
+      "cookies": [],
+      "playerCompatibility": false,
+      "playerProbeCompatibility": false,
+      "deepPlayerCompatibility": false,
+      "enhancedBlocking": false,
+      "regularBlockingWithEnhanced": false,
+      "chromeUa": false,
+      "desktopMode": false,
+      "customUserAgent": "",
+      "useWideViewPort": true,
+      "loadWithOverviewMode": true,
+      "allowProtectedMedia": false,
+      "customTabMode": false,
+      "allowSignInRedirects": false,
+      "googleAuthRedirects": false,
+      "navigationAllowHosts": [],
+      "secureExternalAuth": false,
+      "externalAuthRules": [],
+      "passwordlessEmailAuth": false,
+      "passwordlessLoginUrl": "",
+      "passwordlessWebViewRules": [],
+      "passwordlessBlockedOAuthRules": [],
+      "announcement": "",
+      "showGeneralAnnouncement": true,
+      "fallbackUrls": [],
+      "fallbackUrl": "",
+      "forceFallback": false,
+      "timeoutSeconds": 15
     }
   ],
   "categories": [
@@ -1110,15 +1153,17 @@
     "openSubtitlesApiKey": "Uwf4RI3joZjfqPmK4JhV88XVIjBQ3xrr"
   },
   "appUpdate": {
-    "latestVersionCode": 58,
-    "latestVersionName": "1.5.5",
-    "minimumVersionCode": 58,
+    "latestVersionCode": 59,
+    "latestVersionName": "1.5.6",
+    "minimumVersionCode": 59,
     "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies\/releases\/download\/1.5\/NotmeMovies.apk",
     "alternateUpdateUrl": "",
     "minimumInAppUpdaterVersionCode": 0,
-    "changelog": "Major update\n\n● Added Crunchy roll for Anime Fans\n● Improved Player ui \n● Added new sources for playback\n● Added option remove single tiltes from history and continue watching\n● For windows users V2 is now out with all features\n● Minor fixes on bugs"
+    "changelog": "Update and fixes\n\n● Added alert for crunchy roll to stay       updated\n● Added  option to select quality \n● Gesture controls added all streaming platforms\n● Now watch movies with friends accross distance by creating room which shares your timestamp \n● Minor bug fixes"
   },
-  "animeSources": {},
+  "animeSources": {
+    "catalogue": "managed"
+  },
   "windowsUpdate": {
     "latestVersionCode": 2,
     "latestVersionName": "2",
@@ -1132,7 +1177,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1796982053108,
-    "signature": "MEQCIHgegoeby3P4flz9hBnueIcEztOIaSZyO6ldrrZ55OGNAiAr62cbpOeFkm\/GrlUbDeyZjzAjmCmxYB5nOvgUpnhvpQ=="
+    "signedAt": 1797175042282,
+    "signature": "MEYCIQDL7ZU8xrymy3wL9Yge8dLle15Dhox8AwFDvMWU\/6ymowIhAP\/WxhwgRCvrKLJf2dVRa19b2FsS7JlzwNgQOrdYofis"
   }
 }
