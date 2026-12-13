@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1797175042279,
+  "updatedAt": 1797175268423,
   "sites": [
     {
       "id": "cinehd",
@@ -1165,19 +1165,19 @@
     "catalogue": "managed"
   },
   "windowsUpdate": {
-    "latestVersionCode": 2,
-    "latestVersionName": "2",
-    "minimumVersionCode": 2,
-    "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies-for-windows\/releases\/download\/v2\/NotmeMoviesV2-x64.exe",
+    "latestVersionCode": 11,
+    "latestVersionName": "2.1",
+    "minimumVersionCode": 0,
+    "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies-for-windows\/releases\/download\/v2\/NotmeMovies-Setup-2.1-x64.exe",
     "alternateUpdateUrl": "",
-    "sha256": "27c8f84531311341cedbce9f419d24893778e10afc74da1245c14a1682ed08ef",
-    "changelog": "Major update\n\n● Added Crunchy roll for Anime Fans\n● Improved Player ui \n● Added new sources for playback\n● Added option remove single tiltes from history and continue watching\n● For windows users V2 is now out with all features\n● Minor fixes on bugs"
+    "sha256": "4b31cd283fa325299a59eeb7f5fe9e105085748a10fd637d9ca0986f235f6cfa",
+    "changelog": "What's new in Version 2.1\n\n• Added Crunchyroll for anime fans\n• Redesigned video player\n• Faster and more reliable playback\n• Improved automatic server selection\n• Better regional language support\n• Improved search and recommendations\n• Autoplay for upcoming episodes\n• Improved Fit and Fill screen controls\n• Bug fixes and performance improvements"
   },
   "configSecurity": {
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1797175042282,
-    "signature": "MEYCIQDL7ZU8xrymy3wL9Yge8dLle15Dhox8AwFDvMWU\/6ymowIhAP\/WxhwgRCvrKLJf2dVRa19b2FsS7JlzwNgQOrdYofis"
+    "signedAt": 1797175268427,
+    "signature": "MEUCICOReojtBPsjK7Aq4m5tZB\/pwXeABKwetKAkQGMAZeUMAiEA8dkkkLH18eHeTKOuC8AvaTBlz6QvRJyTwJsoGWnge\/c="
   }
 }
