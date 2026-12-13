@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1797182938190,
+  "updatedAt": 1797186062227,
   "sites": [
     {
       "id": "cinehd",
@@ -1170,14 +1170,14 @@
     "minimumVersionCode": 11,
     "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies-for-windows\/releases\/download\/v2\/NotmeMovies-Setup-2.1-x64.exe",
     "alternateUpdateUrl": "",
-    "sha256": "4b31cd283fa325299a59eeb7f5fe9e105085748a10fd637d9ca0986f235f6cfa",
+    "sha256": "a36cafee2e5ae02e4a5d97f7437656ec34f95c9ffd338a8e3dfe65f8fd5cb667",
     "changelog": "What's new in Version 2.1\n\n• Added Crunchyroll for anime fans\n• Redesigned video player\n• Faster and more reliable playback\n• Improved automatic server selection\n• Better regional language support\n• Improved search and recommendations\n• Autoplay for upcoming episodes\n• Improved Fit and Fill screen controls\n• Bug fixes and performance improvements"
   },
   "configSecurity": {
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1797182938193,
-    "signature": "MEYCIQDfAlwbg03OQ93HHAgVrBbDmQWMxpKzgV7scad5luDE7wIhAO4KsxObjlvqV2ouHD7wJbZw3VIkMxCVu60iBODBeBkz"
+    "signedAt": 1797186062230,
+    "signature": "MEYCIQD0Nbaeh4tdSOx5DU6771xCaH\/QfhFsdSOKUNGQ3J7GagIhAMQVz+jol3jM0Se\/efbFQYjL4xrCtMBgoHdjk\/XU3nvy"
   }
 }
