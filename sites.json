@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1797186062227,
+  "updatedAt": 1797655986802,
   "sites": [
     {
       "id": "cinehd",
@@ -1153,13 +1153,13 @@
     "openSubtitlesApiKey": "Uwf4RI3joZjfqPmK4JhV88XVIjBQ3xrr"
   },
   "appUpdate": {
-    "latestVersionCode": 60,
-    "latestVersionName": "1.5.7",
-    "minimumVersionCode": 60,
+    "latestVersionCode": 61,
+    "latestVersionName": "1.5.8",
+    "minimumVersionCode": 61,
     "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies\/releases\/download\/1.5\/NotmeMovies.apk",
     "alternateUpdateUrl": "",
     "minimumInAppUpdaterVersionCode": 0,
-    "changelog": "Update and fixes\n\n● Added alert for crunchy roll to stay       updated\n● Added  option to select quality \n● Gesture controls added all streaming platforms\n● Now watch movies with friends accross distance by creating room which shares your timestamp \n● Minor bug fixes"
+    "changelog": "Fixes\n● Fixed a bug where autoplay button overlaped\n● Improved speed for tv and devices with low ram\n● Added more sources\n● Other ui fixes\n● Fixed some episode loading issues for users"
   },
   "animeSources": {
     "catalogue": "managed"
@@ -1177,7 +1177,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1797186062230,
-    "signature": "MEYCIQD0Nbaeh4tdSOx5DU6771xCaH\/QfhFsdSOKUNGQ3J7GagIhAMQVz+jol3jM0Se\/efbFQYjL4xrCtMBgoHdjk\/XU3nvy"
+    "signedAt": 1797655986804,
+    "signature": "MEQCIC2veA9TZWmuDzse2m8eauF\/G67W+muwP2OkfFP96fM8AiAbN7DwndARLipt+mZuoWd62Nl0AL8l63StnzRVLTIvng=="
   }
 }
