@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1797656790570,
+  "updatedAt": 1797661668956,
   "sites": [
     {
       "id": "cinehd",
@@ -1170,14 +1170,14 @@
     "minimumVersionCode": 12,
     "updateUrl": "https:\/\/github.com\/newpubgidsamsung-bit\/NotmeMovies-for-windows\/releases\/download\/v2\/NotmeMovies-Setup-2.2-x64.exe",
     "alternateUpdateUrl": "",
-    "sha256": "68875190467aed6fff82b3ad512f26bb81d12be8cce9e4195b374ce077e88096",
+    "sha256": "3f333e9d4fbec521eecc10416d26b39ecfb34184ebb255de8b886870d60f2e87",
     "changelog": "What's new in Version 2.2\n\n• Bug fixes and performance improvements"
   },
   "configSecurity": {
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1797656790574,
-    "signature": "MEUCIQCrZQP3c9RtLLPPf7QfCfcbfmbsc9rEzIXlO0RExQ21SQIgKEKN1Jh2HyfJl3owrTOoK3QlhQZYymF+WnOSWIJodIs="
+    "signedAt": 1797661668960,
+    "signature": "MEUCIQDZ74idWwtJ3wwjWXFzTkqrxBCOMJE9uKA0NFXE+evZ4wIgG0NBDvlOEme6Ovg69fpAxRyXY24yBmm9GeCCMvhQN0c="
   }
 }
