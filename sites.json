@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1797661668956,
+  "updatedAt": 1797663244038,
   "sites": [
     {
       "id": "cinehd",
@@ -42,7 +42,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "offline",
+        "httpCode": 0,
+        "latencyMs": 197,
+        "checkedAt": 1797663218738,
+        "lastSuccessAt": 0,
+        "lastFailureAt": 1797663218738,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 291
+      }
     },
     {
       "id": "movierulz",
@@ -84,7 +97,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 874,
+        "checkedAt": 1797663219871,
+        "lastSuccessAt": 1797663219871,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 257
+      }
     },
     {
       "id": "einthusan",
@@ -126,7 +152,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 391,
+        "checkedAt": 1797663220516,
+        "lastSuccessAt": 1797663220516,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 253
+      }
     },
     {
       "id": "ogomovies",
@@ -168,7 +207,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 1153,
+        "checkedAt": 1797663221974,
+        "lastSuccessAt": 1797663221974,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 302
+      }
     },
     {
       "id": "fmovies",
@@ -210,7 +262,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "offline",
+        "httpCode": 0,
+        "latencyMs": 197,
+        "checkedAt": 1797663222496,
+        "lastSuccessAt": 0,
+        "lastFailureAt": 1797663222496,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 324
+      }
     },
     {
       "id": "spotify",
@@ -259,7 +324,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 439,
+        "checkedAt": 1797663223185,
+        "lastSuccessAt": 1797663223185,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 248
+      }
     },
     {
       "id": "youtube-music",
@@ -303,7 +381,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 279,
+        "checkedAt": 1797663223715,
+        "lastSuccessAt": 1797663223715,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 248
+      }
     },
     {
       "id": "aniwaves",
@@ -345,7 +436,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 515,
+        "checkedAt": 1797663224487,
+        "lastSuccessAt": 1797663224487,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 256
+      }
     },
     {
       "id": "hianime",
@@ -387,7 +491,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 610,
+        "checkedAt": 1797663225341,
+        "lastSuccessAt": 1797663225341,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 242
+      }
     },
     {
       "id": "kisskh",
@@ -429,7 +546,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 206,
+        "latencyMs": 297,
+        "checkedAt": 1797663225880,
+        "lastSuccessAt": 1797663225880,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 240
+      }
     },
     {
       "id": "dramacool",
@@ -471,7 +601,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 20
+      "timeoutSeconds": 20,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 909,
+        "checkedAt": 1797663227028,
+        "lastSuccessAt": 1797663227028,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 238
+      }
     },
     {
       "id": "tinyzone",
@@ -513,7 +656,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 384,
+        "checkedAt": 1797663227659,
+        "lastSuccessAt": 1797663227659,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 245
+      }
     },
     {
       "id": "kissneo",
@@ -555,7 +711,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 872,
+        "checkedAt": 1797663228787,
+        "lastSuccessAt": 1797663228787,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 255
+      }
     },
     {
       "id": "bigboss",
@@ -597,7 +766,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 500,
+        "checkedAt": 1797663229289,
+        "lastSuccessAt": 1797663229289,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "unknown",
+        "iconHttpCode": 0,
+        "iconLatencyMs": -1
+      }
     },
     {
       "id": "youtube",
@@ -639,7 +821,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 283,
+        "checkedAt": 1797663229885,
+        "lastSuccessAt": 1797663229885,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 206,
+        "iconLatencyMs": 312
+      }
     },
     {
       "id": "manga",
@@ -681,7 +876,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 798,
+        "checkedAt": 1797663230684,
+        "lastSuccessAt": 1797663230684,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "unknown",
+        "iconHttpCode": 0,
+        "iconLatencyMs": -1
+      }
     },
     {
       "id": "ao3",
@@ -723,7 +931,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 312,
+        "checkedAt": 1797663230996,
+        "lastSuccessAt": 1797663230996,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "unknown",
+        "iconHttpCode": 0,
+        "iconLatencyMs": -1
+      }
     },
     {
       "id": "manga-go",
@@ -765,7 +986,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 604,
+        "checkedAt": 1797663231601,
+        "lastSuccessAt": 1797663231601,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "unknown",
+        "iconHttpCode": 0,
+        "iconLatencyMs": -1
+      }
     },
     {
       "id": "notme-netflix-hosted",
@@ -808,7 +1042,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 554,
+        "checkedAt": 1797663232414,
+        "lastSuccessAt": 1797663232414,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 200,
+        "iconLatencyMs": 257
+      }
     },
     {
       "id": "notme-prime-hosted",
@@ -851,7 +1098,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 397,
+        "checkedAt": 1797663233070,
+        "lastSuccessAt": 1797663233070,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 200,
+        "iconLatencyMs": 258
+      }
     },
     {
       "id": "notme-world-hosted",
@@ -894,7 +1154,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 289,
+        "checkedAt": 1797663233576,
+        "lastSuccessAt": 1797663233576,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "online",
+        "iconHttpCode": 200,
+        "iconLatencyMs": 216
+      }
     },
     {
       "id": "notme-anime-hosted",
@@ -937,7 +1210,20 @@
       "fallbackUrls": [],
       "fallbackUrl": "",
       "forceFallback": false,
-      "timeoutSeconds": 15
+      "timeoutSeconds": 15,
+      "health": {
+        "status": "online",
+        "httpCode": 200,
+        "latencyMs": 359,
+        "checkedAt": 1797663233936,
+        "lastSuccessAt": 1797663233936,
+        "lastFailureAt": 0,
+        "onlineFallbacks": 0,
+        "totalFallbacks": 0,
+        "iconStatus": "unknown",
+        "iconHttpCode": 0,
+        "iconLatencyMs": -1
+      }
     }
   ],
   "categories": [
@@ -1177,7 +1463,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1797661668960,
-    "signature": "MEUCIQDZ74idWwtJ3wwjWXFzTkqrxBCOMJE9uKA0NFXE+evZ4wIgG0NBDvlOEme6Ovg69fpAxRyXY24yBmm9GeCCMvhQN0c="
+    "signedAt": 1797663244041,
+    "signature": "MEYCIQDZm2Z\/aSbUI7AvzIohlcZRrtQXr2wSYFTezXLWZYFSPQIhAOW\/mB5KvKWmbHKHf3dzbf\/0tPJ4o+ClkLEgAhYI5YAb"
   }
 }
