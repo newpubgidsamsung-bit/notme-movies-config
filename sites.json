@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1798500338914,
+  "updatedAt": 1798500349926,
   "sites": [
     {
       "id": "cinehd",
@@ -1428,7 +1428,7 @@
       "enabled": true
     }
   ],
-  "filters": "block *.doubleclick.net\/*\nblock pagead2.googlesyndication.com\/*\nblock *\/ads\/*\nBlock cdn2.einthusan.io\/promo\/get_premium.mp4\nallow einthusan.tv\/ajax\/movie\/watch\/*\r\nallow *.einthusan.io\/*\r\nallow imasdk.googleapis.com\/js\/sdkloader\/*\nblock *s.click.aliexpress.com\/",
+  "filters": "block *.doubleclick.net\/*\nblock pagead2.googlesyndication.com\/*\nblock *\/ads\/*\nBlock cdn2.einthusan.io\/promo\/get_premium.mp4\nallow einthusan.tv\/ajax\/movie\/watch\/*\r\nallow *.einthusan.io\/*\r\nallow imasdk.googleapis.com\/js\/sdkloader\/*\nblock *s.click.aliexpress.com\/*",
   "announcement": "",
   "network": {
     "generalAdBlockingEnabled": true,
@@ -1463,7 +1463,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1798500338917,
-    "signature": "MEUCIQC3jKAGfwGgTJtynEV1t8decqCHV7lenHTENLkk2pn7lgIgOZ9dTxcv3LscNtPGqUESH79bRcGJJ9WLtIwbfSML8HU="
+    "signedAt": 1798500349929,
+    "signature": "MEUCIAFCTgIXRwz2+vbBsadwp4CNfHh84giQ6BePo97jRQ6PAiEA\/CmxQT8UGaaW4OQU+EX46DXXMHbnRqS4JwqHDIqlSqs="
   }
 }
