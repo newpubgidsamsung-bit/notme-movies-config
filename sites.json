@@ -1,6 +1,6 @@
 {
   "schema": 18,
-  "updatedAt": 1798636193604,
+  "updatedAt": 1798636260457,
   "sites": [
     {
       "id": "cinehd",
@@ -1438,6 +1438,12 @@
       "name": "TorrentsDB",
       "manifestUrl": "https:\/\/torrentsdb.com\/manifest.json",
       "enabled": true
+    },
+    {
+      "id": "org.flickystream.addon",
+      "name": "Flix-Streams",
+      "manifestUrl": "https:\/\/flixnest.app\/flix-streams\/manifest.json",
+      "enabled": true
     }
   ],
   "filters": "block *createlouisville.org\/*\nblock *wallabooks.com\/*\nblock *yamaexchange.com\/*\nblock *usrpubtrck.com\/*\nblock *bootieslap.rest\/*\nblock s.click.aliexpress.com\nblock s.click.aliexpress.com\/*\nblock *s.click.aliexpress.com\/*\nblock *\/s.click.aliexpress.com\/*\nblock *.doubleclick.net\/*\nblock pagead2.googlesyndication.com\/*\nblock *\/ads\/*\nblock cdn2.einthusan.io\/promo\/get_premium.mp4\nblock onelink.*\nblock s.click.*\nblock *.onelink.me\nblock *.appsflyer.com\nblock *.adjust.com\nblock *.adjust.io\nblock *.app.link\nallow einthusan.tv\/ajax\/movie\/watch\/*\nallow *.einthusan.io\/*\nallow imasdk.googleapis.com\/js\/sdkloader\/*",
@@ -1475,7 +1481,7 @@
     "algorithm": "SHA256withECDSA",
     "keyId": "1C1D60D43C9F704A",
     "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8FpEzzK0H78fJ\/Gzw\/ldLJXI8BheArtZ1O97ezgevmX3GPV3TIoEXCBKH38REgsqBxTVL9xmb70AvPWT8bll2Q==",
-    "signedAt": 1798636193607,
-    "signature": "MEUCIQDdoHPuIY+y2opDLb\/UnBzuInEGoAMdudNO\/Wur3LuUBQIgXkv22mmxl+vG0TvgCWbN21mtPsdqm0ZmVp5JQXe8tIM="
+    "signedAt": 1798636260460,
+    "signature": "MEUCIH6Bb+9\/dLIcLqEhdRx\/M8p7B6+t0blIxCCCSMeGDhAuAiEAvjKCPon8hjTVN1mJxlXG2UTgWSv\/dPIOeTgNKsvuIyY="
   }
 }
